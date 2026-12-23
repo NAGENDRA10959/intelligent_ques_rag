@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Data (user uploads, generated indexes)
+data/uploads/
+data/index/
+
+# Models (too large for git)
+models/base_model/
+models/custom_rag_model/
+
+# Training artifacts
+training/checkpoints/
+training/logs/
+training/evaluation_results.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Pytest
+.pytest_cache/
+htmlcov/

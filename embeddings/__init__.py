@@ -1,0 +1,1 @@
+from embeddings.embedding_model import EmbeddingModel
